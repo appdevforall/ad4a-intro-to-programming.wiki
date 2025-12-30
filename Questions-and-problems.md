@@ -17,6 +17,10 @@
 
 ## Problems
 
+- It is not obvious what buttons in Code on the Go do, and there doesn't seem to be a way to hover over them and get info.
+- Is it possible to run an Android application without installing (from Code on the Go)?
+- There should be a way to run a console application within Code on the Go.
+- There should be a way to run `jshell` within Code on the Go.
 - When creating a new project with “Empty Activity,” the editor says that the package `com.example.<whatever>.databinding` does not exist. Yet the project compiles. So either the editor is wrong or the project isn’t compiling correctly.
 - Entirely unclear whether the editor automatically saves. If it doesn't, how do you save a file? (Files are automatically saved when building, but apparently not otherwise.)
 - Terminals don’t go away automatically and there’s not a good way to figure out how many you have open.

@@ -32,6 +32,10 @@
     task for a build. When creating a new Java project using `gradle init`,
     the task needed is `build`. The defualt task does not build the project.
 
+## Suggestions
+
+- Add Gradle to the default user PATH in the terminal.
+
 ## AD4A IDE info
 
 - Terminal starting locations

@@ -3,7 +3,6 @@
 ## Questions
 - Why does `chmod +x gradlew` not work? Umask is 077 by default. Is `chmod` overridden?
 - Why can I not see AppDev4All project files in the Files application? (Cannot see /storage at all, it appears. However, there appears to be a URI prefix that allows access, just not `file://`.)
-- How to add a project template for a non-GUI program?
 - Why is `/bin` not readable? Why is `/bin` not on the PATH? Why is `/data` not readable?
 - Why do .htm and .html files show in the file browser with “lop” appended?
 - How do I open an HTML file, such as Javadoc generated for an AD4A project?

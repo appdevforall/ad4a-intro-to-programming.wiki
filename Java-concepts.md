@@ -1,6 +1,6 @@
 # Java concepts introduced by version
 
-Showing the _last_ version where the feature was previewed (i.e., the final spec), except that features previewed in Java 21 are shown in that version as well, since that is the version installed on the test phone.
+Showing the _last_ version where the feature was officially introduced, if possible, or the last version previewed or the the version, except that features previewed in Java 21 are shown in that version as well, since that is the version installed on the test phone.
 
 ## Java 9
 
@@ -10,18 +10,15 @@ Showing the _last_ version where the feature was previewed (i.e., the final spec
 
 - [Switch Expressions](https://docs.oracle.com/javase/specs/jls/se13/preview/switch-expressions.html)
 
-## Java 14
-
-- [Text Blocks](https://docs.oracle.com/javase/specs/jls/se14/preview/specs/text-blocks-jls.html)
-
 ## Java 15
 
-- [Pattern matching for `instanceof`](https://docs.oracle.com/javase/specs/jls/se15/preview/specs/patterns-instanceof-jls.html)
-- [Records](https://docs.oracle.com/javase/specs/jls/se15/preview/specs/records-jls.html)
+- Text blocks ([JDK-8236934](https://bugs.java.com/bugdatabase/view_bug.do?bug_id=JDK-8236934))
 
 ## Java 16
 
 - [Sealed Classes](https://docs.oracle.com/javase/specs/jls/se16/preview/specs/sealed-classes-jls.html)
+- Records ([JEP 395](https://openjdk.java.net/jeps/395))
+- Pattern matching for `instanceof` ([JEP 394](https://openjdk.java.net/jeps/394))
 
 ## Java 20
 
@@ -36,6 +33,7 @@ Showing the _last_ version where the feature was previewed (i.e., the final spec
 
 ## Java 22
 
+- Unnamed variables and patterns ([JEP 456](https://openjdk.org/jeps/456))
 - [Statements Before `super(...)`](https://docs.oracle.com/javase/specs/jls/se22/preview/specs/statements-before-super-jls.html)
 - [String Templates](https://docs.oracle.com/javase/specs/jls/se22/preview/specs/string-templates-jls.html)
 
@@ -43,12 +41,10 @@ Showing the _last_ version where the feature was previewed (i.e., the final spec
 
 - [Implicitly Declared Classes and Instance `main` Methods](https://docs.oracle.com/javase/specs/jls/se23/preview/specs/implicitly-declared-classes-instance-main-methods-jls.html)
 
-## Java 24
-
-- [Flexible Constructor Bodies](https://docs.oracle.com/javase/specs/jls/se24/preview/specs/flexible-constructor-bodies-jls.html)
-- [Module Import Declarations](https://docs.oracle.com/javase/specs/jls/se24/preview/specs/module-import-declarations-jls.html)
-- [Simple Source Files and Instance `main` Methods](https://docs.oracle.com/javase/specs/jls/se24/preview/specs/simple-source-files-instance-main-methods-jls.html)
-- [Module Import Declarations](https://docs.oracle.com/javase/specs/jvms/se24/preview/specs/module-import-declarations-jvms.html)
 ## Java 25
 
 - [Primitive Types in Patterns, `instanceof`, and `switch`](https://docs.oracle.com/javase/specs/jls/se25/preview/specs/primitive-types-in-patterns-instanceof-switch-jls.html)
+- Module Import Declarations ([JEP 507](https://openjdk.org/jeps/507))
+- Compact source files and instance `main` methods ([JEP 512](https://openjdk.org/jeps/512))
+- Flexible constructor bodies ([JEP 513](https://openjdk.org/jeps/513))
+
